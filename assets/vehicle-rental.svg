@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#122235"/><stop offset="1" stop-color="#172433"/></linearGradient>
+    <linearGradient id="car" x2=".2" y2="1"><stop stop-color="#dfe8e7"/><stop offset="1" stop-color="#a5bec5"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="36"/></filter>
+  </defs>
+  <rect width="800" height="480" fill="url(#bg)"/>
+  <circle cx="513" cy="255" r="210" fill="#3c91a5" opacity=".13" filter="url(#glow)"/>
+  <rect x="39" y="34" width="722" height="412" rx="12" fill="#151f2c" stroke="#e0eaf0" stroke-opacity=".13"/>
+  <text x="66" y="75" fill="#edf3f5" font-family="Arial,sans-serif" font-size="13" font-weight="700">WAYFARER<tspan fill="#54c6ce">.drive</tspan></text>
+  <text x="452" y="72" fill="#a2afbb" font-family="Arial,sans-serif" font-size="9">Discover</text><text x="512" y="72" fill="#a2afbb" font-family="Arial,sans-serif" font-size="9">How it works</text><text x="597" y="72" fill="#a2afbb" font-family="Arial,sans-serif" font-size="9">Help</text>
+  <rect x="665" y="56" width="67" height="24" rx="4" fill="#34556a"/>
+  <text x="680" y="72" fill="#e1eff0" font-family="Arial,sans-serif" font-size="8">Sign in</text>
+  <text x="69" y="139" fill="#72d4d8" font-family="Arial,sans-serif" font-size="9" letter-spacing="2">TAKE THE SCENIC ROUTE</text>
+  <text x="69" y="177" fill="#eff3f5" font-family="Arial,sans-serif" font-size="28" font-weight="700">The road is yours.</text>
+  <text x="69" y="201" fill="#a3b2bf" font-family="Arial,sans-serif" font-size="10">Find a ride for wherever the day takes you.</text>
+  <rect x="69" y="223" width="311" height="63" rx="5" fill="#202f3d" stroke="#e3f0f1" stroke-opacity=".1"/>
+  <text x="85" y="244" fill="#8299a6" font-family="Arial,sans-serif" font-size="8" letter-spacing="1">PICK-UP LOCATION</text>
+  <text x="85" y="266" fill="#ecf1f3" font-family="Arial,sans-serif" font-size="10">Where are you headed?</text>
+  <path d="M349 248v22" stroke="#fff" stroke-opacity=".14"/>
+  <text x="364" y="260" fill="#68d0d5" font-family="Arial,sans-serif" font-size="15">⌖</text>
+  <rect x="69" y="302" width="147" height="44" rx="4" fill="#202f3d" stroke="#e3f0f1" stroke-opacity=".1"/>
+  <text x="83" y="319" fill="#8299a6" font-family="Arial,sans-serif" font-size="8">PICK-UP DATE</text><text x="83" y="335" fill="#e5edf0" font-family="Arial,sans-serif" font-size="9">Choose a date</text>
+  <rect x="225" y="302" width="155" height="44" rx="4" fill="#202f3d" stroke="#e3f0f1" stroke-opacity=".1"/>
+  <text x="239" y="319" fill="#8299a6" font-family="Arial,sans-serif" font-size="8">RETURN DATE</text><text x="239" y="335" fill="#e5edf0" font-family="Arial,sans-serif" font-size="9">Choose a date</text>
+  <rect x="69" y="360" width="151" height="32" rx="4" fill="#44b9bf"/>
+  <text x="91" y="381" fill="#10212a" font-family="Arial,sans-serif" font-size="9" font-weight="700">EXPLORE VEHICLES  →</text>
+  <path d="M418 320 450 242q6-14 23-19l47-11q19-35 45-52 13-9 37-9h56q21 0 34 20l39 62q15 5 18 18l7 35q2 15-12 20l-30 4H446q-23-1-28-14Z" fill="url(#car)" stroke="#eff4f1" stroke-opacity=".7" stroke-width="2"/>
+  <path d="m486 220 25-47q8-11 20-13l30-7v67Z" fill="#395365"/>
+  <path d="m572 220v-67h55q12 0 19 10l34 57Z" fill="#375064"/>
+  <path d="m501 229 4-6h180l14 7" fill="none" stroke="#f4f4e8" stroke-width="3" opacity=".7"/>
+  <path d="M425 280h50M695 280h48" stroke="#e5f4e5" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="483" cy="317" r="25" fill="#17222e" stroke="#a9c5c6" stroke-width="4"/><circle cx="483" cy="317" r="9" fill="#678491"/>
+  <circle cx="696" cy="317" r="25" fill="#17222e" stroke="#a9c5c6" stroke-width="4"/><circle cx="696" cy="317" r="9" fill="#678491"/>
+  <path d="M455 355h250" stroke="#d5ecf2" stroke-opacity=".16"/>
+  <text x="462" y="377" fill="#99adba" font-family="Arial,sans-serif" font-size="8" letter-spacing="1">YOUR NEXT JOURNEY STARTS HERE</text>
+</svg>

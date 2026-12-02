@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#131a2d"/><stop offset="1" stop-color="#272044"/></linearGradient>
+    <linearGradient id="photo" x2=".8" y2="1"><stop stop-color="#edaa73"/><stop offset=".48" stop-color="#a44c60"/><stop offset="1" stop-color="#402848"/></linearGradient>
+    <linearGradient id="glow" x2="1"><stop stop-color="#9f7dff"/><stop offset="1" stop-color="#3bd8de"/></linearGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="30"/></filter>
+  </defs>
+  <rect width="800" height="480" fill="url(#bg)"/>
+  <circle cx="580" cy="147" r="110" fill="#a457aa" opacity=".23" filter="url(#blur)"/>
+  <rect x="44" y="37" width="712" height="407" rx="13" fill="#171a2a" stroke="#ffffff" stroke-opacity=".13"/>
+  <rect x="44" y="37" width="712" height="37" rx="13" fill="#202238"/>
+  <circle cx="64" cy="55" r="4" fill="#ff877d"/><circle cx="78" cy="55" r="4" fill="#f2cb72"/><circle cx="92" cy="55" r="4" fill="#78d8ac"/>
+  <text x="112" y="60" fill="#d9d8e9" font-family="Arial,sans-serif" font-size="10" letter-spacing="2">FRAMEORA</text>
+  <text x="659" y="60" fill="#a9adc2" font-family="Arial,sans-serif" font-size="9">Studio</text>
+  <text x="72" y="111" fill="#a895ff" font-family="Arial,sans-serif" font-size="9" letter-spacing="2">YOUR CREATIVE ASSISTANT</text>
+  <text x="72" y="144" fill="#f4f1ff" font-family="Arial,sans-serif" font-size="23" font-weight="700">A vision, brought to life.</text>
+  <text x="72" y="164" fill="#a7a9bd" font-family="Arial,sans-serif" font-size="10">Plan the shoot. Imagine the shot. Make it yours.</text>
+  <rect x="72" y="191" width="293" height="177" rx="6" fill="#222439" stroke="#ffffff" stroke-opacity=".12"/>
+  <text x="90" y="216" fill="#ddd8f5" font-family="Arial,sans-serif" font-size="10" font-weight="700">WHAT ARE YOU CREATING?</text>
+  <text x="90" y="241" fill="#8d91a9" font-family="Arial,sans-serif" font-size="9">Describe a scene or a mood</text>
+  <rect x="88" y="251" width="260" height="47" rx="4" fill="#171a2a" stroke="#ffffff" stroke-opacity=".13"/>
+  <text x="101" y="270" fill="#c7c4d9" font-family="Arial,sans-serif" font-size="9">Golden hour by the coast,</text><text x="101" y="284" fill="#c7c4d9" font-family="Arial,sans-serif" font-size="9">a quiet editorial portrait...</text>
+  <text x="90" y="320" fill="#8d91a9" font-family="Arial,sans-serif" font-size="8">STYLE</text>
+  <rect x="128" y="307" width="67" height="23" rx="11" fill="#332b57" stroke="#9e87ff" stroke-opacity=".55"/>
+  <text x="142" y="322" fill="#d8cdff" font-family="Arial,sans-serif" font-size="8">Editorial</text>
+  <rect x="88" y="340" width="107" height="21" rx="4" fill="url(#glow)"/>
+  <text x="103" y="354" fill="#fff" font-family="Arial,sans-serif" font-size="8" font-weight="700">✳  GENERATE IDEA</text>
+  <rect x="386" y="101" width="337" height="267" rx="6" fill="url(#photo)"/>
+  <circle cx="593" cy="191" r="68" fill="#ffda9d" opacity=".73"/>
+  <path d="M387 307 472 223l48 46 63-75 140 128v46H387Z" fill="#382943" opacity=".94"/>
+  <path d="m387 335 128-92 60 43 75-55 73 70v67H387Z" fill="#332e4e"/>
+  <path d="M507 368c9-52 37-77 78-77s65 28 71 77" fill="#252036"/>
+  <ellipse cx="586" cy="261" rx="33" ry="40" fill="#332633"/>
+  <path d="M550 255c-4-37 12-60 39-60 29 0 41 22 35 58-11-8-20-18-25-30-10 15-26 26-49 32Z" fill="#201d2d"/>
+  <path d="M393 381h310" stroke="#ffffff" stroke-opacity=".2"/>
+  <circle cx="409" cy="348" r="3" fill="#d5cdff"/><text x="420" y="351" fill="#f0ebff" font-family="Arial,sans-serif" font-size="8" letter-spacing="1">CONCEPT PREVIEW</text>
+  <rect x="662" y="338" width="42" height="19" rx="9" fill="#201c35" stroke="#ffffff" stroke-opacity=".2"/>
+  <text x="672" y="351" fill="#d4cbff" font-family="Arial,sans-serif" font-size="7">AI ✳</text>
+</svg>
